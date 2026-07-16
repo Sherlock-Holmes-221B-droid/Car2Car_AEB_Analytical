@@ -10,7 +10,7 @@ The system also incorporates **Forward Collision Warning (FCW)** functionality t
 
 ## System Architecture
 
-Car2Car_AEB.png
+![Car2Car_AEB](Car2Car_AEB.png)
 
 ---
 
